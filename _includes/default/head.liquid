@@ -90,3 +90,10 @@
     <meta name="twitter:image" content="{{ '/' | absolute_url }}{% if page.thumbnail %}{{ page.thumbnail }}{% else %}{{ page.feature-img | default: site.header_feature_image }}{% endif %}">
     <meta name="twitter:image:alt" content="{{ page.title | default: site.title }}">
 </head>
+
+{% if page.url == "/" %}
+<!-- Visitors to the github.io address land on the main site; project pages (/dzonglish/ etc.) are unaffected. -->
+<script>
+  if (location.hostname === 'androidilicious.github.io') location.replace('https://www.diwaspuri.com/');
+</script>
+{% endif %}
