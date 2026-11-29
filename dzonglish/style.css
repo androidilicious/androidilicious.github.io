@@ -45,3 +45,8 @@ footer a:hover { color: #fff; }
   .hero { grid-template-columns: 1fr; padding-top: 14px; } .hero .art { max-width: 190px; order: -1; justify-self: start; }
   .grid, .shots { grid-template-columns: 1fr; } nav a { margin-left: 12px; }
 }
+
+.story { max-width: 720px; border-left: 3px solid var(--gold); padding: 2px 0 2px 18px; }
+.story p { margin: 0 0 12px; color: #d5def0; font-size: 16.5px; }
+.story p:first-child { color: #fff; font-size: 19px; font-weight: 600; }
+.story p:last-child { margin-bottom: 0; }
