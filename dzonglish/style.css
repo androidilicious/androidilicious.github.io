@@ -50,3 +50,6 @@ footer a:hover { color: #fff; }
 .story p { margin: 0 0 12px; color: #d5def0; font-size: 16.5px; }
 .story p:first-child { color: #fff; font-size: 19px; font-weight: 600; }
 .story p:last-child { margin-bottom: 0; }
+
+.story p.cite { font-size: 14px; color: var(--muted); margin-top: 12px; }
+.card p a { white-space: nowrap; }
